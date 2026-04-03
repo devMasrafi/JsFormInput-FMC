@@ -1,0 +1,190 @@
+@font-face {
+  font-family: Karla;
+  src: url(../assets/fonts/Karla-VariableFont_wght.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Gree--200--lighter: rgb(223, 241, 231);
+  --Green--600--medium: hsl(169, 82%, 27%);
+  --Red: hsl(0, 66%, 54%);
+
+  --White: hsl(0, 0%, 100%);
+  --Grey-500-medium: hsl(186, 15%, 59%);
+  --Grey-900-darker: hsl(187, 24%, 22%);
+}
+
+body {
+  background-color: var(--Gree--200--lighter);
+  font-family: Karla;
+
+  height: 100vh;
+}
+body label {
+  font-size: 1rem;
+  text-transform: capitalize;
+
+  font-family: Karla;
+}
+
+body input {
+  outline: none;
+}
+
+body input:focus {
+  outline: 1px solid var(--Green--600--medium);
+}
+
+.mainContent {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 6rem 0;
+}
+
+.toast {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: var(--Green--600--medium);
+  color: var(--White);
+  padding: 16px 20px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px var(--Gree--200--lighter);
+  z-index: 999;
+  transform: translateX(-120%);
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.toast.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+.hidden {
+  display: none;
+}
+
+form {
+  background-color: var(--White);
+  box-shadow: 0 10px 1rem var(--Gree--200--lighter);
+  width: 500px;
+  height: 600px;
+
+  padding: 1.5rem 2rem;
+
+  border-radius: 1rem;
+}
+
+form h2 {
+  text-transform: capitalize;
+  font-size: 1.7rem;
+
+  font-weight: 700;
+}
+
+.names {
+  display: flex;
+  justify-content: space-between;
+}
+.userFristName,
+.userLastName,
+.userEmail,
+.userMessage,
+.userConsent {
+  display: flex;
+  flex-direction: column;
+}
+
+.names,
+.userEmail,
+.querySelection,
+.userMessage {
+  margin: 2rem 0;
+}
+
+/* Names */
+.userFristName input {
+  padding: 0.3rem 1rem;
+  margin-top: 0.3rem;
+  border-radius: 0.3rem;
+  border: 1px solid var(--Grey-500-medium);
+}
+
+.userLastName input {
+  padding: 0.3rem 1rem;
+  margin-top: 0.3rem;
+  border-radius: 0.3rem;
+  border: 1px solid var(--Grey-500-medium);
+}
+
+/* Email */
+.userEmail input {
+  padding: 0.3rem 1rem;
+  margin-top: 0.4rem;
+  border-radius: 0.3rem;
+  border: 1px solid var(--Grey-500-medium);
+}
+
+/* query Section */
+.queryType {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.queryType label {
+  display: flex;
+  align-items: center;
+
+  margin-top: 0.6rem;
+  padding: 0.6rem 1rem;
+
+  border-radius: 6px;
+  border: 1px solid var(--Grey-500-medium);
+}
+
+/* message */
+
+.message {
+  border: 1px solid var(--Grey-500-medium);
+  border-radius: 6px;
+  margin-top: 0.5rem;
+  outline: none;
+  resize: none;
+}
+
+/* submit Btn */
+
+.submitBtn {
+  padding: 0.5rem 0;
+
+  border-radius: 6px;
+  border: 1px solid var(--Grey-500-medium);
+  background-color: var(--Green--600--medium);
+
+  font-size: 20px;
+  text-transform: capitalize;
+  color: var(--White);
+  margin-top: 1rem;
+}
+
+/* toast message */
+
+
+
+/* Footer */
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
